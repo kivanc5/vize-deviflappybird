@@ -1,0 +1,26 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 46e23d7ac5f7a534595935554250f1f0, type: 3}
+  m_Name: ObstacleData
+  m_EditorClassIdentifier: Assembly-CSharp::ObstacleData
+  moveSpeed: 5.5999975
+  spawnInterval: 2
+  minGapY: -1.5
+  maxGapY: 1.5
+  gapSize: 3
+  speedIncreasePerScore: 0.1
+  scoreThreshold: 5
+  maxMoveSpeed: 8
+  enemySpawnChance: 0.7
+  enemyMoveSpeed: 2
+  enemyHealth: 1
+  woodBlockSpawnChance: 0.7
